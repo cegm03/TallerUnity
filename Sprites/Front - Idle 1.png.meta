@@ -1,0 +1,546 @@
+fileFormatVersion: 2
+guid: ff55efe0feeb3c5438ad22bf87d43ec0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 7422745655104225518
+    second: Front - Idle 1_0
+  - first:
+      213: -18270412043330414
+    second: Front - Idle 1_1
+  - first:
+      213: 4680938990415358885
+    second: Front - Idle 1_2
+  - first:
+      213: -1409064121212719699
+    second: Front - Idle 1_3
+  - first:
+      213: -8768119426724842700
+    second: Front - Idle 1_4
+  - first:
+      213: -4750886329604820834
+    second: Front - Idle 1_5
+  - first:
+      213: -3192777715145994173
+    second: Front - Idle 1_6
+  - first:
+      213: 4559297450602036104
+    second: Front - Idle 1_7
+  - first:
+      213: 3690658887799777115
+    second: Front - Idle 1_8
+  - first:
+      213: 2506827982385388820
+    second: Front - Idle 1_9
+  - first:
+      213: 7985767613728893651
+    second: Front - Idle 1_10
+  - first:
+      213: -6162542604973086707
+    second: Front - Idle 1_11
+  - first:
+      213: 2006344876758212430
+    second: Front - Idle 1_12
+  - first:
+      213: -8836420833583865614
+    second: Front - Idle 1_13
+  - first:
+      213: 2819362974259568891
+    second: Front - Idle 1_14
+  - first:
+      213: 8298036023414731245
+    second: Front - Idle 1_15
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Front - Idle 1_0
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1536
+        width: 255
+        height: 281
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee0cf8e88d3e20760800000000000000
+      internalID: 7422745655104225518
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_1
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1536
+        width: 255
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 29cd14438271fbff0800000000000000
+      internalID: -18270412043330414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_2
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1536
+        width: 255
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5ababfa063906f040800000000000000
+      internalID: 4680938990415358885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_3
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 1536
+        width: 255
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dad2e55b5aff17ce0800000000000000
+      internalID: -1409064121212719699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_4
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 1056
+        width: 255
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4333ddd36d1615680800000000000000
+      internalID: -8768119426724842700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_5
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 1056
+        width: 255
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9035a3fd06711eb0800000000000000
+      internalID: -4750886329604820834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_6
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 1056
+        width: 255
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34090f98599f0b3d0800000000000000
+      internalID: -3192777715145994173
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_7
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 1056
+        width: 255
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88b7a7800e0e54f30800000000000000
+      internalID: 4559297450602036104
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_8
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 576
+        width: 255
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b57a17a54bad73330800000000000000
+      internalID: 3690658887799777115
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_9
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 576
+        width: 255
+        height: 272
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41d171ba4ca0ac220800000000000000
+      internalID: 2506827982385388820
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_10
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 576
+        width: 255
+        height: 274
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da2123955523de60800000000000000
+      internalID: 7985767613728893651
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_11
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 576
+        width: 255
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d086e5db6204a7aa0800000000000000
+      internalID: -6162542604973086707
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_12
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 96
+        width: 255
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e4f191c0908f7db10800000000000000
+      internalID: 2006344876758212430
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_13
+      rect:
+        serializedVersion: 2
+        x: 593
+        y: 96
+        width: 255
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f06f58b11abe5580800000000000000
+      internalID: -8836420833583865614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_14
+      rect:
+        serializedVersion: 2
+        x: 1073
+        y: 96
+        width: 255
+        height: 279
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf061adffa3602720800000000000000
+      internalID: 2819362974259568891
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Front - Idle 1_15
+      rect:
+        serializedVersion: 2
+        x: 1553
+        y: 96
+        width: 255
+        height: 280
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de1b7056ccb882370800000000000000
+      internalID: 8298036023414731245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Front - Idle 1_0: 7422745655104225518
+      Front - Idle 1_1: -18270412043330414
+      Front - Idle 1_10: 7985767613728893651
+      Front - Idle 1_11: -6162542604973086707
+      Front - Idle 1_12: 2006344876758212430
+      Front - Idle 1_13: -8836420833583865614
+      Front - Idle 1_14: 2819362974259568891
+      Front - Idle 1_15: 8298036023414731245
+      Front - Idle 1_2: 4680938990415358885
+      Front - Idle 1_3: -1409064121212719699
+      Front - Idle 1_4: -8768119426724842700
+      Front - Idle 1_5: -4750886329604820834
+      Front - Idle 1_6: -3192777715145994173
+      Front - Idle 1_7: 4559297450602036104
+      Front - Idle 1_8: 3690658887799777115
+      Front - Idle 1_9: 2506827982385388820
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
